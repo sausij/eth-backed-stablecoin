@@ -1,4 +1,4 @@
-# NaiveStablecoin
+# ETH-backed stablecoin
 This file explains the structure of the submission folder, and how to execute the sofware for demonstration/testing purposes.
 
 -> Addresses.txt: Contract addresses for the deployed smart contracts on the Ethereum Ropsten testnet.
